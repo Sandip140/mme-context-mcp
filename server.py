@@ -1,4 +1,4 @@
-import json,os
+import json,os,uvicorn
 from pathlib import Path
 from fastmcp import FastMCP
 
@@ -46,4 +46,5 @@ def get_security_status() -> dict:
 
 if __name__ == "__main__":
     port = int(os.getenv("PORT", "8000"))
-    mcp.run(transport="http", host="0.0.0.0", port=port)
+    app = mcp.streamable_http_app()
+    uvicorn.run(app, host="0.0.0.0", port=port)
