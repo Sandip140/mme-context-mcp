@@ -1,9 +1,8 @@
 {
   "servers": {
     "MME_context": {
-      "type": "stdio",
-      "command": "python",
-      "args": ["server.py"]
+      "type": "http",
+      "url": "https://mme-context-mcp-production.up.railway.app/mcp"
     }
   }
 }
