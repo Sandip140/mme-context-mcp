@@ -1,12 +1,14 @@
+
+Minimal `pyproject.toml`:
+
+```toml
 [project]
 name = "mme-context-mcp"
 version = "0.1.0"
 description = "MME Application Monitoring project context MCP server"
 readme = "README.md"
 requires-python = ">=3.10"
-dependencies = [
-    "fastmcp>=2.0.0",
-]
+dependencies = ["fastmcp>=2.0.0"]
 
 [project.scripts]
 mme-context-mcp = "server:mcp.run"
