@@ -1,0 +1,6 @@
+# Core MCP server framework
+fastmcp>=2.0.0
+
+# Testing (used by test_server.py)
+# fastmcp's Client is included in the fastmcp package itself,
+# so no extra dependency is needed for the test script.

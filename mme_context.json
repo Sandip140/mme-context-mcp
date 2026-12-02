@@ -1,0 +1,14 @@
+{
+  "project": {
+    "name": "MME Application Monitoring",
+    "last_updated": "2026-12-02"
+  },
+  "tech_stack": {
+    "backend": [
+      { "name": "Python", "version": "3.11+" },
+      { "name": "FastMCP", "version": "2.x" }
+    ]
+  },
+  "upcoming_updates": [],
+  "security": {}
+}
