@@ -1,4 +1,4 @@
-import json
+import json,os
 from pathlib import Path
 from fastmcp import FastMCP
 
@@ -45,5 +45,6 @@ def get_security_status() -> dict:
     return data.get("security") or {}
 
 if __name__ == "__main__":
-    # Local VS Code connection using stdio
-    mcp.run(transport="http", host="0.0.0.0", port=8000, path="/mcp")
+
+    port = int(os.getenv("PORT", "8000"))
+    mcp.run(transport="http", host="0.0.0.0", port=port)
