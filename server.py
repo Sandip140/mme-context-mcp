@@ -46,5 +46,5 @@ def get_security_status() -> dict:
 
 if __name__ == "__main__":
     port = int(os.getenv("PORT", "8000"))
-    app = mcp.streamable_http_app()
+    app = mcp.http_app(stateless_http=True)
     uvicorn.run(app, host="0.0.0.0", port=port)
