@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "MME_context": {
+      "type": "stdio",
+      "command": "python",
+      "args": ["server.py"]
+    }
+  }
+}
