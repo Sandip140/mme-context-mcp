@@ -46,4 +46,4 @@ def get_security_status() -> dict:
 
 if __name__ == "__main__":
     # Local VS Code connection using stdio
-    mcp.run(transport="stdio")
+    mcp.run(transport="http", host="0.0.0.0", port=8000, path="/mcp")
