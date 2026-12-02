@@ -1,6 +1,11 @@
 {
   "servers": {
-    "MME_context": {
+    "MME_context_local": {
+      "type": "stdio",
+      "command": "python",
+      "args": ["${workspaceFolder}/server.py"]
+    },
+    "MME_context_remote": {
       "type": "http",
       "url": "https://mme-context-mcp-production.up.railway.app/mcp"
     }
