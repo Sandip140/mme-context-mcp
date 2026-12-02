@@ -1,0 +1,35 @@
+# --- Data / reports (never publish) ---
+input/
+*.xlsx
+*.xls
+*.csv
+*.log
+
+# --- Python ---
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+
+# --- Secrets / local config ---
+.env
+.env.*
+*.local.json
+secrets/
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.vscode/settings.json
+.idea/
+
+# --- MCP local build artifacts ---
+*.pid
+.venv
+# Ignore the entire input folder (Excel reports, server logs, etc.)
+input/
